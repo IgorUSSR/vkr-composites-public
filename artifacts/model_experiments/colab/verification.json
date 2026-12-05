@@ -1,0 +1,9 @@
+{
+  "environment": "colab",
+  "train_oof_rows": 655,
+  "fold_rmse_recalculated": 260,
+  "grid_candidates": 16,
+  "mlp_partitions_checked": 66,
+  "test_evaluated": false,
+  "point14_ridge_reproduced": true
+}

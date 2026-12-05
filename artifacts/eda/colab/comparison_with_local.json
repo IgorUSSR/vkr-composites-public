@@ -1,0 +1,74 @@
+{
+  "tables": [
+    {
+      "file": "angle_counts.csv",
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0
+    },
+    {
+      "file": "candidate_rows.csv",
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0
+    },
+    {
+      "file": "column_codes.csv",
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0
+    },
+    {
+      "file": "correlation_pairs.csv",
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0
+    },
+    {
+      "file": "descriptive_statistics.csv",
+      "numerically_equal": true,
+      "byte_equal": false,
+      "max_abs_difference": 2.2737367544323206e-13
+    },
+    {
+      "file": "iqr_bounds.csv",
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0
+    },
+    {
+      "file": "iqr_candidates.csv",
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0
+    },
+    {
+      "file": "iqr_cell_mask.csv",
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0
+    },
+    {
+      "file": "pearson.csv",
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0
+    },
+    {
+      "file": "repetition_summary.csv",
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0
+    },
+    {
+      "file": "spearman.csv",
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0
+    }
+  ],
+  "rtol": 1e-12,
+  "atol": 1e-12,
+  "tests_exit_code": 0,
+  "environment": "colab"
+}

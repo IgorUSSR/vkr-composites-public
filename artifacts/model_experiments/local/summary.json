@@ -1,0 +1,164 @@
+{
+  "environment": "local",
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "catboost": "1.2.8",
+    "scipy": "1.17.0"
+  },
+  "config_sha256": "af3842b1ef74a6be9490dd75996e68b9b948aa74a7f7f9cc99e6f2f67570a0c9",
+  "input_sha256": {
+    "artifacts/preprocessing/local/normalized.csv": "9c693eb471103e193a773e8ee60181f37beb381707fa837add04feeed55c49fd",
+    "artifacts/cleaning/local/cleaned.csv": "c696fe8908f8a551c53c6a960ba00d26d8ee488247f6aaac2ddff0e9217abbbb",
+    "artifacts/splits/local/angle_counts.csv": "b8669d5ce8abd6c59eb9ce19ea04534c163afef6fdd993a0d48a57a3078d018b",
+    "artifacts/splits/local/cv_folds.csv": "92ce67a3fd344053f1b5f81cd5964efea2f4c49d41cfe617f3dd6f2046137560",
+    "artifacts/splits/local/fold_sizes.csv": "c73399e518a691a7834ad9350094fec5aaf381e2d860b041f5c850a73e634cdc",
+    "artifacts/splits/local/split_membership.csv": "df33c7f28bb6eb3fcf28a79b9d89c96d9f2b65aa32a13becf1b4c51e626b0637",
+    "artifacts/splits/local/test_indices.csv": "12edacbbdfdca5dd71b281fe146c24071e9e10d419153cec6cb09811fb20b85b",
+    "artifacts/splits/local/train_indices.csv": "e0139dc5c1e8abb07fedf58db9c172ed92395d96561ddf7013d37ec742132fdf"
+  },
+  "code_sha256": {
+    "evaluation.py": "5978999f3edec15ff2dcfbecf8a565bc69ea8db44aac14fd3400323196b7500d",
+    "models.py": "4e1a533a1684e19a52933f339fd1dc1d7f5a3d81f384bd4a3b829546f09f02f8",
+    "neural.py": "cad74d1f28c84cdaa4dc4714af346c34bec9f44f59fef63aa339b51b779515b6",
+    "baselines.py": "094ff9030fbbdec75a23c39df04050c83327428e25382dc2474a5f9bee9ae3bd"
+  },
+  "counts": {
+    "screen_cv": 160,
+    "screen_full_train": 16,
+    "grid_cv": 160,
+    "grid_refit": 4,
+    "grid_oof_repeat": 40,
+    "neural_outer": 60,
+    "neural_final": 6
+  },
+  "selected": {
+    "modulus": {
+      "candidate": "elasticnet_tuned",
+      "cv_rmse": 3.0604105191305324,
+      "model_file": "modulus.joblib",
+      "features": [
+        "Соотношение матрица-наполнитель",
+        "Плотность, кг/м3",
+        "модуль упругости, ГПа",
+        "Количество отвердителя, м.%",
+        "Содержание эпоксидных групп,%_2",
+        "Температура вспышки, С_2",
+        "Поверхностная плотность, г/м2",
+        "Потребление смолы, г/м2",
+        "Угол нашивки, град",
+        "Шаг нашивки",
+        "Плотность нашивки"
+      ],
+      "target": "Модуль упругости при растяжении, ГПа",
+      "target_parameters": "target_modulus.json",
+      "parameters": {
+        "alpha": 0.02,
+        "copy_X": true,
+        "fit_intercept": true,
+        "l1_ratio": 0.5,
+        "max_iter": 10000,
+        "positive": false,
+        "precompute": false,
+        "random_state": null,
+        "selection": "cyclic",
+        "tol": 0.0001,
+        "warm_start": false
+      },
+      "dummy_reference_remains": true
+    },
+    "strength": {
+      "candidate": "elasticnet_tuned",
+      "cv_rmse": 464.9642469605109,
+      "model_file": "strength.joblib",
+      "features": [
+        "Соотношение матрица-наполнитель",
+        "Плотность, кг/м3",
+        "модуль упругости, ГПа",
+        "Количество отвердителя, м.%",
+        "Содержание эпоксидных групп,%_2",
+        "Температура вспышки, С_2",
+        "Поверхностная плотность, г/м2",
+        "Потребление смолы, г/м2",
+        "Угол нашивки, град",
+        "Шаг нашивки",
+        "Плотность нашивки"
+      ],
+      "target": "Прочность при растяжении, МПа",
+      "target_parameters": "target_strength.json",
+      "parameters": {
+        "alpha": 0.002,
+        "copy_X": true,
+        "fit_intercept": true,
+        "l1_ratio": 0.5,
+        "max_iter": 10000,
+        "positive": false,
+        "precompute": false,
+        "random_state": null,
+        "selection": "cyclic",
+        "tol": 0.0001,
+        "warm_start": false
+      },
+      "dummy_reference_remains": true
+    },
+    "ratio": {
+      "candidate": "mlp_32_16",
+      "mean_cv_rmse_over_seeds": 0.9178522345018817,
+      "seed": 42,
+      "best_epoch": 51,
+      "fit_rows": 524,
+      "stop_rows": 131,
+      "model_file": "ratio.joblib",
+      "features": [
+        "Плотность, кг/м3",
+        "модуль упругости, ГПа",
+        "Количество отвердителя, м.%",
+        "Содержание эпоксидных групп,%_2",
+        "Температура вспышки, С_2",
+        "Поверхностная плотность, г/м2",
+        "Потребление смолы, г/м2",
+        "Угол нашивки, град",
+        "Шаг нашивки",
+        "Плотность нашивки"
+      ],
+      "target": "Соотношение матрица-наполнитель",
+      "target_parameters": "target_ratio.json",
+      "hidden_layer_sizes": [
+        32,
+        16
+      ]
+    }
+  },
+  "train_rows": 655,
+  "test_rows_reserved": 281,
+  "test_evaluated": false,
+  "feature_counts": {
+    "modulus": 11,
+    "strength": 11,
+    "ratio": 10
+  },
+  "artifact_sha256": {
+    "fold_metrics.csv": "a567d15e51150298045744452c6352591f2302d2d5b5a65cd63f00bf224c62fa",
+    "grid_cv_results_raw.csv": "6e042e3ad00bc6bb304a9ea45baa42a0a632e461d59f9107ed0f94527129c7b9",
+    "grid_results.csv": "38bdb2b250c24d3b6d8d6ea6d4c62c44e22abd4fddca99b7615159f5d6fd2ace",
+    "learning_curves.csv": "fd1391696891c995e3ede05fc82a52138fc89121b485efa279308d01e4a684bc",
+    "models/mlp_32_16_17.joblib": "69d7e0028a49e3cbf29d15f4caafa966a8e81304b223180df8eb548fd78da2ef",
+    "models/mlp_32_16_2026.joblib": "b24c2e03a5dd57bcb2e22576fb963ac1f2bfff2898d07ca63963df934377deda",
+    "models/mlp_32_16_42.joblib": "f0ab8baa7ffcbb9b232045ac1e4b65b5f0b18ffd521125b5925c9c6fc96bcba4",
+    "models/mlp_64_32_16_17.joblib": "24a2d69888e60ea37d17431b34709ca7e262afbdefb21a68b89aff9585fd5640",
+    "models/mlp_64_32_16_2026.joblib": "095bc0c17debc751e975d0152c6f7746b9e867baa6591bf40b5b3fe689c9cfec",
+    "models/mlp_64_32_16_42.joblib": "9527a639c2a0c9edb84be3cec8489c01dc2559c9684f782800393a6ffec815ab",
+    "models/modulus.joblib": "bed23c8889cf1bbdd5f3e712fa58937c77eb06cf9ca260d97f40ed5c4646e402",
+    "models/ratio.joblib": "f0ab8baa7ffcbb9b232045ac1e4b65b5f0b18ffd521125b5925c9c6fc96bcba4",
+    "models/strength.joblib": "e38e6db12a13e41f7377b9be80e42bfeed6cd42dc9a2858855ed2c062b1b9f9a",
+    "neural.csv": "239a144de382ce4edbd8a110818a474a75701261f8f824c0a97c201d950722e0",
+    "neural_membership.csv": "8d0a35ddf00c413fd04b4e7ed52650dd923d2dc0e721792cb256bd71ac645dbf",
+    "oof_errors.csv": "ed87ed50d2611c56c1fd67fee72ed11536b9053feb55802f0f48720ac0c39b6f",
+    "oof_predictions.csv": "d1d886112634119668851f767ea90f000345113be0fe56aeae623b8ab6769d3a",
+    "screen.csv": "f1189f8f9c4b05354a6da952f5ce0c08f123a296383135e4e57ca80d62dc3b14",
+    "screen_parameters.json": "8b6f3d95c5d83a31992b273ddd0f0fe26175c0cd321e175701f495807e3660dc",
+    "tuned.csv": "24a04b87d25ffc55b46cc32a2c46c631f11c26420b4ca46d7a70f2332e80805a"
+  }
+}

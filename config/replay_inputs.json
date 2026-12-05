@@ -1,0 +1,22 @@
+{
+  "zip_sha256": "e5fc00e2d08938ed710bace79010ea4dcc847e7a7b0ee7f67db124887cc6fe83",
+  "members": {
+    "22_2_reference.csv": "44b666c804aa32ac78d87c575384e913b324e74094ffc281de7af0b9861d61b8",
+    "dictionary_source.txt": "851887f51752509467a1c5edf56af706f571e2f1f5d49d1a880d833692a82655",
+    "followup_reference.zip": "8c7482af8dff9f1e242454db52961e29650aad3680330f64b0237006b6ff1674",
+    "main_preparation_reference.json": "96c4f0b7e651e09ee247807b6f93d2f99025eec7747be214a66dcf0f6e1f6a8f",
+    "original.zip": "41f3cc1cca966fc3d5aba7e973ea19fc0ec0fd4991e6884a7b6299ba6ff7a0b0",
+    "ph/bp_original.csv": "e0b8f55f7b23a44e20650890d31aa85dce7ed31c1d6381bfc3ab3f028a3b5816",
+    "ph/nup_original.csv": "dd0afdba9f41f951d96fe33479723500a12f30875ea1f5d034f91c961ac96862",
+    "ph/scientific_effects.csv": "8c43acc0155e35482399402c4ded2d00c12ca42dc2e922ecc619deb7bebabee9",
+    "ph/scientific_regimes.csv": "1ed7a5ca378fd5c46a1d0df8bda5e35fb6ad824d515113244a7ecc16e60c766d",
+    "ph/sources_register.csv": "a2de87ea02d4feda2071d99ea3d3c9a579153bd262bc269bf1a79aa562c62049",
+    "research_reference.zip": "ecbac82727331946f97eebb3519626eec47705d652314618d0903423d94112cf",
+    "stage4_colab_reference.zip": "e732cdfb4992d65211d5ec5adf59ae042d8bd55faee2e68a14c0f803131a110a"
+  },
+  "historical_code_commit": "ddcb046de0a6ee0a12d61e85ace7d5d5347bdae4",
+  "workbooks": {
+    "X_nup.xlsx": "1c7aa1be64596020f5621ca72f0d0de43d2dc689ca48ff2229bb393f1e08cb52",
+    "X_bp.xlsx": "14b6a82bdc7511c15a8e58397cf42855e9ffa51baa289b8253cec288dca812c8"
+  }
+}

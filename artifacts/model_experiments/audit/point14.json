@@ -1,0 +1,12 @@
+{
+  "local_csv_reproduced": 9,
+  "local_artifact_hashes_verified": 11,
+  "saved_colab_executed_cells": 4,
+  "saved_colab_tests_passed": 21,
+  "input_and_code_hashes_match_colab": true,
+  "train_rows": 655,
+  "reserved_test_rows": 281,
+  "test_evaluated": false,
+  "ridge_advantage_confirmed": false,
+  "colab_notebook_sha256": "c1f16a4181c8064be76d5d61f5713544f763f4c8568c7e5472acde25a8f96e24"
+}

@@ -1,0 +1,10 @@
+column,condition,checked_rows,violation_count,action
+"Плотность, кг/м3",> 0,1023,0,exclude_if_violated
+Соотношение матрица-наполнитель,>= 0,1023,0,exclude_if_violated
+"модуль упругости, ГПа",>= 0,1023,0,exclude_if_violated
+"Количество отвердителя, м.%",>= 0,1023,0,exclude_if_violated
+"Содержание эпоксидных групп,%_2",>= 0,1023,0,exclude_if_violated
+"Поверхностная плотность, г/м2",>= 0,1023,0,exclude_if_violated
+"Модуль упругости при растяжении, ГПа",>= 0,1023,0,exclude_if_violated
+"Прочность при растяжении, МПа",>= 0,1023,0,exclude_if_violated
+"Потребление смолы, г/м2",>= 0,1023,0,exclude_if_violated

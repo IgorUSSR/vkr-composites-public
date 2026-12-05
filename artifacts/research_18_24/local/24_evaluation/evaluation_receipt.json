@@ -1,0 +1,31 @@
+{
+  "freeze_sha256": "42fbe1f6c066fe72b6fe0793a4310c4737f9ced10562f3b31ed9891c709c737e",
+  "train": 655,
+  "test": 281,
+  "configurations": 51,
+  "metric_rows": 153,
+  "selected": {
+    "modulus": {
+      "point": 14,
+      "model": "dummy_mean",
+      "seed": 42,
+      "cv_rmse": 3.0604105191305324,
+      "meets_baseline_criterion": false
+    },
+    "strength": {
+      "point": 15,
+      "model": "extra_trees",
+      "seed": 42,
+      "cv_rmse": 465.0245316656466,
+      "meets_baseline_criterion": true
+    },
+    "ratio": {
+      "point": 14,
+      "model": "dummy_median",
+      "seed": 42,
+      "cv_rmse": 0.8992900422121582,
+      "meets_baseline_criterion": false
+    }
+  },
+  "no_selection_on_test": true
+}

@@ -1,0 +1,96 @@
+{
+  "revision": "1.0",
+  "base_plan": "7.2",
+  "scope": "train_and_saved_10fold_cv_only",
+  "test_evaluation": false,
+  "normalized_sha256": "9c693eb471103e193a773e8ee60181f37beb381707fa837add04feeed55c49fd",
+  "cleaned_sha256": "c696fe8908f8a551c53c6a960ba00d26d8ee488247f6aaac2ddff0e9217abbbb",
+  "split_sha256": {
+    "angle_counts.csv": "b8669d5ce8abd6c59eb9ce19ea04534c163afef6fdd993a0d48a57a3078d018b",
+    "cv_folds.csv": "92ce67a3fd344053f1b5f81cd5964efea2f4c49d41cfe617f3dd6f2046137560",
+    "fold_sizes.csv": "c73399e518a691a7834ad9350094fec5aaf381e2d860b041f5c850a73e634cdc",
+    "split_membership.csv": "df33c7f28bb6eb3fcf28a79b9d89c96d9f2b65aa32a13becf1b4c51e626b0637",
+    "test_indices.csv": "12edacbbdfdca5dd71b281fe146c24071e9e10d419153cec6cb09811fb20b85b",
+    "train_indices.csv": "e0139dc5c1e8abb07fedf58db9c172ed92395d96561ddf7013d37ec742132fdf"
+  },
+  "normalization_before_split": true,
+  "random_state": 42,
+  "models": [
+    "dummy_mean",
+    "dummy_median",
+    "ridge"
+  ],
+  "ridge": {
+    "alpha": 1.0,
+    "solver": "svd",
+    "fit_intercept": true
+  },
+  "primary_metric": "mean_fold_rmse_original_units",
+  "reference": "dummy_mean",
+  "stability_criterion": {
+    "minimum_fold_wins": 7,
+    "require_lower_mean_rmse_than_both_dummies": true,
+    "require_lower_pooled_oof_rmse_than_reference": true
+  },
+  "criterion_note": "Рабочий критерий устойчивого преимущества в этой CV; не тест статистической значимости.",
+  "mape_zero_threshold": 1e-08,
+  "cross_environment_rtol": 1e-10,
+  "cross_environment_atol": 1e-10,
+  "availability_assumption": "Показатели, не обозначенные двумя конечными свойствами, принимаются как входные данные учебной постановки. Их доступность при реальном производственном прогнозе не подтверждена по каждой колонке.",
+  "ambiguous_modulus_note": "Колонка модуль упругости, ГПа рассматривается как отдельный числовой вход по учебной постановке; объект измерения и доступность до изготовления требуют уточнения. Не отождествляется с целевым модулем при растяжении.",
+  "tasks": {
+    "modulus": {
+      "target": "Модуль упругости при растяжении, ГПа",
+      "unit": "ГПа",
+      "features": [
+        "Соотношение матрица-наполнитель",
+        "Плотность, кг/м3",
+        "модуль упругости, ГПа",
+        "Количество отвердителя, м.%",
+        "Содержание эпоксидных групп,%_2",
+        "Температура вспышки, С_2",
+        "Поверхностная плотность, г/м2",
+        "Потребление смолы, г/м2",
+        "Угол нашивки, град",
+        "Шаг нашивки",
+        "Плотность нашивки"
+      ],
+      "target_parameters": "target_modulus.json"
+    },
+    "strength": {
+      "target": "Прочность при растяжении, МПа",
+      "unit": "МПа",
+      "features": [
+        "Соотношение матрица-наполнитель",
+        "Плотность, кг/м3",
+        "модуль упругости, ГПа",
+        "Количество отвердителя, м.%",
+        "Содержание эпоксидных групп,%_2",
+        "Температура вспышки, С_2",
+        "Поверхностная плотность, г/м2",
+        "Потребление смолы, г/м2",
+        "Угол нашивки, град",
+        "Шаг нашивки",
+        "Плотность нашивки"
+      ],
+      "target_parameters": "target_strength.json"
+    },
+    "ratio": {
+      "target": "Соотношение матрица-наполнитель",
+      "unit": "исходная единица отношения, база не установлена",
+      "features": [
+        "Плотность, кг/м3",
+        "модуль упругости, ГПа",
+        "Количество отвердителя, м.%",
+        "Содержание эпоксидных групп,%_2",
+        "Температура вспышки, С_2",
+        "Поверхностная плотность, г/м2",
+        "Потребление смолы, г/м2",
+        "Угол нашивки, град",
+        "Шаг нашивки",
+        "Плотность нашивки"
+      ],
+      "target_parameters": "target_ratio.json"
+    }
+  }
+}

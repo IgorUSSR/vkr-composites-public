@@ -1,0 +1,69 @@
+{
+  "revision": "1.0",
+  "environment": "colab",
+  "python": "3.13.18",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0"
+  },
+  "source_sha256": {
+    "X_bp.xlsx": "14b6a82bdc7511c15a8e58397cf42855e9ffa51baa289b8253cec288dca812c8",
+    "X_nup.xlsx": "1c7aa1be64596020f5621ca72f0d0de43d2dc689ca48ff2229bb393f1e08cb52"
+  },
+  "cleaned_sha256": "c696fe8908f8a551c53c6a960ba00d26d8ee488247f6aaac2ddff0e9217abbbb",
+  "config_sha256": "ade5db825847d9d8f2446f7f1f6f3fbaa67ce167a608713a0450fe6941a28ae7",
+  "code_sha256": "0da8b8ffc19dd66f7653db0d4de7ad437dc778fda8f1bca5e719a528979a8627",
+  "rows": 936,
+  "columns": 13,
+  "fit_scope": "all_cleaned_rows_before_split",
+  "feature_range": [
+    0.0,
+    1.0
+  ],
+  "clip": false,
+  "base_continuous_candidates": 9,
+  "target_scalers": 3,
+  "constant_columns": [],
+  "roundtrip_max_abs_error": 4.547473508864641e-13,
+  "roundtrip_passed": true,
+  "angle_mapping": {
+    "0": 0,
+    "90": 1
+  },
+  "angle_counts": {
+    "0": 457,
+    "90": 479
+  },
+  "parameter_files": [
+    "candidate_inputs.json",
+    "target_modulus.json",
+    "target_strength.json",
+    "target_ratio.json",
+    "angle_encoder.json"
+  ],
+  "invariants_checked": [
+    "originals_unchanged",
+    "cleaned_values_match_originals",
+    "saved_coefficients_reloaded",
+    "roundtrip_passed",
+    "csv_roundtrip_exact",
+    "index_preserved",
+    "no_clipping"
+  ],
+  "split_performed_here": false,
+  "models_trained": false,
+  "artifact_sha256": {
+    "angle_mapping.csv": "24a585542030505d28af4fc3d8a9a69e95a3ee698ffe2538ce5d990555bdf024",
+    "normalized.csv": "9c693eb471103e193a773e8ee60181f37beb381707fa837add04feeed55c49fd",
+    "parameters/angle_encoder.json": "42f9771b30f04b904225dcdc73721efbf26d9a261a8139616d1e6c817d372837",
+    "parameters/candidate_inputs.json": "39b13f1c96d900406e617f616b9c480f35d172a4d10510c6cfc6cb4d3c1a7f05",
+    "parameters/target_modulus.json": "6159739a24cf49dba5d6b960fdca3e3e2e0faef19ef806a04bf5a6d260f1202c",
+    "parameters/target_ratio.json": "6ede363f9d508cef4085fda6706635f06b35c1111231f7ed7a8902ed17339de2",
+    "parameters/target_strength.json": "0cddfd80e64463fea5b305c2f9eb427f43772b07c671d00486ef2f239e7b29ec",
+    "ranges.csv": "1a787996a33bf567e8b99e5ade9777c97bfbf54fa917eb204083b035be288a3a",
+    "roundtrip.csv": "4841eb4d136b083898a65ee14b9baa006f0ea87c7f593a2f69cdabb78841631f",
+    "schema.json": "63e6e9cd60bd4eccfafca706a8c71d3eb61d3e24558be8dbab0b6ed3153a9904"
+  }
+}

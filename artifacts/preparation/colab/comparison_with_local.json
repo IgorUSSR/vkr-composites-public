@@ -1,0 +1,81 @@
+{
+  "environment": "colab",
+  "tests_passed": 16,
+  "rtol": 1e-12,
+  "atol": 1e-12,
+  "tables": {
+    "preprocessing/angle_mapping.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "preprocessing/normalized.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "preprocessing/ranges.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "preprocessing/roundtrip.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "splits/angle_counts.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "splits/cv_folds.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "splits/fold_sizes.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "splits/split_membership.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "splits/test_indices.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "splits/train_indices.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    }
+  },
+  "json_parameters": {
+    "angle_encoder.json": {
+      "semantic_equal": true,
+      "byte_equal": true
+    },
+    "candidate_inputs.json": {
+      "semantic_equal": true,
+      "byte_equal": true
+    },
+    "target_modulus.json": {
+      "semantic_equal": true,
+      "byte_equal": true
+    },
+    "target_ratio.json": {
+      "semantic_equal": true,
+      "byte_equal": true
+    },
+    "target_strength.json": {
+      "semantic_equal": true,
+      "byte_equal": true
+    }
+  },
+  "all_equal": true
+}

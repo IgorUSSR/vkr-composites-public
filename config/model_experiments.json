@@ -1,0 +1,42 @@
+{
+  "base_plan": "7.3",
+  "random_state": 42,
+  "primary_metric": "mean_fold_rmse_original_units",
+  "minimum_fold_wins": 7,
+  "finalists_per_task": 2,
+  "screen": {
+    "ridge": {"alpha": 1.0, "solver": "svd"},
+    "lasso": {"alpha": 0.001, "max_iter": 10000},
+    "elasticnet": {"alpha": 0.002, "l1_ratio": 0.5, "max_iter": 10000},
+    "knn": {"n_neighbors": 15, "weights": "distance"},
+    "svr": {"C": 1.0, "epsilon": 0.05, "gamma": "scale"},
+    "random_forest": {"n_estimators": 64, "max_depth": 5, "min_samples_leaf": 5},
+    "extra_trees": {"n_estimators": 64, "max_depth": 5, "min_samples_leaf": 5},
+    "catboost": {"iterations": 100, "depth": 4, "learning_rate": 0.05, "l2_leaf_reg": 5}
+  },
+  "grids": {
+    "ridge": {"alpha": [0.1, 1.0, 10.0, 100.0]},
+    "lasso": {"alpha": [0.0005, 0.001, 0.005, 0.02]},
+    "elasticnet": {"alpha": [0.002, 0.02], "l1_ratio": [0.2, 0.5]},
+    "knn": {"n_neighbors": [15, 45], "weights": ["uniform", "distance"]},
+    "svr": {"C": [0.1, 1.0], "epsilon": [0.05, 0.15]},
+    "random_forest": {"max_depth": [3, 5], "min_samples_leaf": [5, 15]},
+    "extra_trees": {"max_depth": [3, 5], "min_samples_leaf": [5, 15]},
+    "catboost": {"depth": [3, 4], "l2_leaf_reg": [5, 20]}
+  },
+  "neural": {
+    "architectures": {"mlp_32_16": [32, 16], "mlp_64_32_16": [64, 32, 16]},
+    "seeds": [42, 17, 2026],
+    "export_seed": 42,
+    "activation": "relu",
+    "optimizer": "adam",
+    "learning_rate": 0.001,
+    "alpha": 0.001,
+    "batch_size": 32,
+    "max_epochs": 160,
+    "patience": 15,
+    "min_delta": 0.000001,
+    "validation_fraction": 0.2,
+    "loss": "squared_error"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "revision": "1.0",
+  "environment": "local",
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "config_sha256": "d44fde1b25e7f82ac243e3abe9b9e43dd93acb0f0a2e3b8dcacdb7f57d062302",
+  "code_sha256": "094ff9030fbbdec75a23c39df04050c83327428e25382dc2474a5f9bee9ae3bd",
+  "input_sha256": {
+    "artifacts/preprocessing/local/normalized.csv": "9c693eb471103e193a773e8ee60181f37beb381707fa837add04feeed55c49fd",
+    "artifacts/cleaning/local/cleaned.csv": "c696fe8908f8a551c53c6a960ba00d26d8ee488247f6aaac2ddff0e9217abbbb",
+    "artifacts/splits/local/angle_counts.csv": "b8669d5ce8abd6c59eb9ce19ea04534c163afef6fdd993a0d48a57a3078d018b",
+    "artifacts/splits/local/cv_folds.csv": "92ce67a3fd344053f1b5f81cd5964efea2f4c49d41cfe617f3dd6f2046137560",
+    "artifacts/splits/local/fold_sizes.csv": "c73399e518a691a7834ad9350094fec5aaf381e2d860b041f5c850a73e634cdc",
+    "artifacts/splits/local/split_membership.csv": "df33c7f28bb6eb3fcf28a79b9d89c96d9f2b65aa32a13becf1b4c51e626b0637",
+    "artifacts/splits/local/test_indices.csv": "12edacbbdfdca5dd71b281fe146c24071e9e10d419153cec6cb09811fb20b85b",
+    "artifacts/splits/local/train_indices.csv": "e0139dc5c1e8abb07fedf58db9c172ed92395d96561ddf7013d37ec742132fdf"
+  },
+  "train_rows": 655,
+  "test_rows_reserved": 281,
+  "test_rows_used_for_model_fit_or_metrics": 0,
+  "test_evaluated": false,
+  "features_per_task": {
+    "modulus": 11,
+    "strength": 11,
+    "ratio": 10
+  },
+  "models": [
+    "dummy_mean",
+    "dummy_median",
+    "ridge"
+  ],
+  "ridge_parameters": {
+    "alpha": 1.0,
+    "solver": "svd",
+    "fit_intercept": true
+  },
+  "random_state": 42,
+  "cv": {
+    "folds": 10,
+    "source": "saved cv_folds.csv",
+    "scope": "train only",
+    "fits": 90
+  },
+  "full_train_fits": 9,
+  "oof_predictions_per_task_and_model": 655,
+  "primary_metric": "mean_fold_rmse_original_units",
+  "metrics_unit": "original target units; MAPE percent",
+  "comparison": [
+    {
+      "task": "modulus",
+      "ridge_fold_wins_vs_mean": 3,
+      "folds": 10,
+      "cv_rmse_dummy_mean": 3.0604105191305324,
+      "cv_rmse_dummy_median": 3.0620707579260933,
+      "cv_rmse_ridge": 3.095029766101322,
+      "relative_rmse_improvement_percent": -1.1311961828122774,
+      "criterion_passed": false,
+      "conclusion": "Критерий устойчивого преимущества не выполнен"
+    },
+    {
+      "task": "strength",
+      "ridge_fold_wins_vs_mean": 4,
+      "folds": 10,
+      "cv_rmse_dummy_mean": 466.1799268028261,
+      "cv_rmse_dummy_median": 465.96530124291314,
+      "cv_rmse_ridge": 466.8599539228718,
+      "relative_rmse_improvement_percent": -0.14587224394440046,
+      "criterion_passed": false,
+      "conclusion": "Критерий устойчивого преимущества не выполнен"
+    },
+    {
+      "task": "ratio",
+      "ridge_fold_wins_vs_mean": 5,
+      "folds": 10,
+      "cv_rmse_dummy_mean": 0.8993980708705547,
+      "cv_rmse_dummy_median": 0.8992900422121582,
+      "cv_rmse_ridge": 0.9022168992957098,
+      "relative_rmse_improvement_percent": -0.3134127719916835,
+      "criterion_passed": false,
+      "conclusion": "Критерий устойчивого преимущества не выполнен"
+    }
+  ],
+  "invariants_checked": [
+    "approved_inputs_hashes",
+    "target_columns_not_in_X",
+    "test_not_in_model_fits_or_metrics",
+    "each_train_row_one_oof_prediction",
+    "metrics_after_inverse_target",
+    "serialized_models_reloaded",
+    "upstream_unchanged"
+  ],
+  "limitations": [
+    "Предобработка всей таблицы выполнена до split; CV не независима от этого этапа.",
+    "Показатели, не обозначенные двумя конечными свойствами, принимаются как входные данные учебной постановки. Их доступность при реальном производственном прогнозе не подтверждена по каждой колонке.",
+    "Колонка модуль упругости, ГПа рассматривается как отдельный числовой вход по учебной постановке; объект измерения и доступность до изготовления требуют уточнения. Не отождествляется с целевым модулем при растяжении.",
+    "Низкий R2 и отсутствие преимущества линейной модели не доказывают независимости или происхождения данных."
+  ],
+  "artifact_sha256": {
+    "cv_summary.csv": "e2a6b61fffbe80266990ca47a42436e620a316b4ed362110539efb9312f259c0",
+    "feature_roles.csv": "3312541561ed7738736419fb3013a8ffa2b8f8dfcab564f76ca5e2e51b2facbb",
+    "feature_specification.json": "c50349e16f8f8d8f819424244474bc85eae76eb9bae0c10a059ea65498207f7e",
+    "fitted_models.json": "8d2ef63772a68c07b4122af42386b9f5043dee0fbefa4ef04a02ade91f8c0933",
+    "fold_metrics.csv": "6e0a5dd6219f62863faa29191e6f775b832b279358743b559b6cc866f3fab441",
+    "metrics.csv": "8fe4cd255b2b18c6097f2c4d778b24f8eda166079a85a7602fda96c2da9135b8",
+    "oof_errors.csv": "f70b152b8aeafe329c489f79492edcb90b9ecde24af92e2e328c2e0a740a0bbb",
+    "oof_predictions.csv": "acf4927f2b475377f7342cd3aa9c6b8d425e6022eebdf77fdccbe13657a33093",
+    "ridge_vs_dummy.csv": "11eaacd78760fbba13288225f6e72a304f3cbb9b53cc1f4b5bf84bb24899905c",
+    "target_diagnostics.csv": "3423b0702e66f2285a53b422eacc412f69933a449d067bd726429e3a72feb063",
+    "train_predictions.csv": "a1f546757067617cdc462b90a0a3fde070988d0840f09459e1cced76bc10b5c4"
+  }
+}

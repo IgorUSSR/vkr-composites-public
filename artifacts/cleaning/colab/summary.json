@@ -1,0 +1,81 @@
+{
+  "revision": "1.0",
+  "environment": "colab",
+  "python": "3.13.18",
+  "versions": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "openpyxl": "3.1.5"
+  },
+  "source_sha256": {
+    "X_nup.xlsx": "1c7aa1be64596020f5621ca72f0d0de43d2dc689ca48ff2229bb393f1e08cb52",
+    "X_bp.xlsx": "14b6a82bdc7511c15a8e58397cf42855e9ffa51baa289b8253cec288dca812c8"
+  },
+  "config_sha256": "4b1efb21b26ddffc222dd79492c4d3efe12ac38a6687c67e3613d09e952b43ca",
+  "code_sha256": {
+    "src/cleaning.py": "c3e7d0c879e0167399d449d5537b98eeddc7f3603c16076690e1c003d148c552",
+    "src/eda.py": "3640d1429ac280b2ff23931adf3b34e58c853f4a568b021adb6d99e217dde830",
+    "src/data_contract.py": "0fe11948caa79e4b96e8b4bd7263f3e199c4566b09f55f98a58dca65befa0f4b"
+  },
+  "input_rows": 1023,
+  "physical_excluded_rows": 0,
+  "physical_review_cells": 676,
+  "physical_review_rows": 674,
+  "iqr_selected_columns": [
+    "Соотношение матрица-наполнитель",
+    "Плотность, кг/м3",
+    "модуль упругости, ГПа",
+    "Количество отвердителя, м.%",
+    "Содержание эпоксидных групп,%_2",
+    "Температура вспышки, С_2",
+    "Поверхностная плотность, г/м2",
+    "Модуль упругости при растяжении, ГПа",
+    "Прочность при растяжении, МПа",
+    "Потребление смолы, г/м2",
+    "Шаг нашивки",
+    "Плотность нашивки"
+  ],
+  "iqr_coefficient": 1.5,
+  "iqr_passes": 1,
+  "iqr_flagged_cells": 93,
+  "iqr_excluded_rows": 87,
+  "retained_rows": 936,
+  "removed_fraction": 0.08504398826979472,
+  "angle_counts": [
+    {
+      "angle_degrees": 0,
+      "before": 520,
+      "after": 457
+    },
+    {
+      "angle_degrees": 90,
+      "before": 503,
+      "after": 479
+    }
+  ],
+  "invariants_checked": [
+    "input_unchanged",
+    "retained_values_unchanged",
+    "disjoint_complete_partition",
+    "both_angle_categories_retained",
+    "finite_output"
+  ],
+  "normalized": false,
+  "split": false,
+  "models_trained": false,
+  "artifact_sha256": {
+    "angle_counts.csv": "139d285ec8b62fd5df2ff35dd3cdba82b452d5b96de33a0a5d56198b10817350",
+    "cleaned.csv": "c696fe8908f8a551c53c6a960ba00d26d8ee488247f6aaac2ddff0e9217abbbb",
+    "excluded_cells.csv": "a9a0834d527d4463531f05ccd545f516a375d33d913442e1ffb839a689f1b5c0",
+    "excluded_rows.csv": "95bbe8ebfcfc0451e8d19f9a044190f828fb620e8ce3a7223b2ff3a4b7961f5c",
+    "iqr_bounds.csv": "4aa3efbe73910a1fb24a91045b0dc3c5bcf0e92a7de154a400ab873b66fcb10b",
+    "iqr_cell_mask.csv": "9e1a5c0295235a71171efcad527bfe406fde99775470a1c4dfcd9cae1ae08846",
+    "physical_checks.csv": "64059951b1ebe5afbe093b410e863a37c1a3f95c71ddf387d527a20381116375",
+    "physical_review.csv": "d69ff48f1ec595773a359e22ca7fc376095046a761924e119959b5842d883b95",
+    "physical_violations.csv": "d705b339074e24e3470f7f36e17d71166ebbaae765bc61d265c3dc999c22de18",
+    "row_membership.csv": "4916159cb8a2222d602f908486529b1980b5904ad00c042f85ccecf8999480da",
+    "statistics_after.csv": "7170e943c7557c570b4378a31093e0e6faaed3fed45629981163895416c5354b",
+    "statistics_before.csv": "75448b4d233b0225ac40c21822b2cca150917e6605ce1501c330cec9c300561c"
+  }
+}

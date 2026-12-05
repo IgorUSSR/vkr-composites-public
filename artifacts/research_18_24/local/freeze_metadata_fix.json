@@ -1,0 +1,7 @@
+{
+  "before": "14b502ca9e3f67bc247dbf2ee0ffc3ecae7ddc655102375c246f5ab32199ac75",
+  "after": "42fbe1f6c066fe72b6fe0793a4310c4737f9ced10562f3b31ed9891c709c737e",
+  "reason": "Исправлены счетчики строк обучения и ранней остановки MLP до оценки test.",
+  "registry_and_selection_identical": true,
+  "test_scored_at_correction": false
+}

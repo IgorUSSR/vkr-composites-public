@@ -1,0 +1,4 @@
+task,n,ridge_mse_reduction,p_preview,p_final,p_final_3targets
+modulus,983,-0.014435049338030082,0.44,0.434,1
+strength,983,-0.011614279670317806,0.345,0.334,1
+ratio,983,-0.018074979084350185,0.77,0.764,1

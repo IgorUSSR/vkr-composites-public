@@ -1,0 +1,2 @@
+-r ../requirements_research_18_24.txt
+streamlit==1.52.2

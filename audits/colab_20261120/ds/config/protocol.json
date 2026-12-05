@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-18",
+  "master_seed": 20261118,
+  "state": "DS: выполнено локально дважды; PHY01-PHY21: выполнено локально и перепроверено; Colab не запускался",
+  "inputs": {
+    "X_bp.xlsx": {
+      "rows": 1023,
+      "content_columns": 10,
+      "sha256": "14b6a82bdc7511c15a8e58397cf42855e9ffa51baa289b8253cec288dca812c8"
+    },
+    "X_nup.xlsx": {
+      "rows": 1040,
+      "content_columns": 3,
+      "sha256": "1c7aa1be64596020f5621ca72f0d0de43d2dc689ca48ff2229bb393f1e08cb52"
+    }
+  },
+  "input_data_policy": "не включать оригинальные XLSX в выходной ZIP; проверить перед расчетом",
+  "segments": {
+    "X_bp": {
+      "first23": [
+        0,
+        22
+      ],
+      "last1000": [
+        23,
+        1022
+      ],
+      "first40": [
+        0,
+        39
+      ],
+      "last983": [
+        40,
+        1022
+      ]
+    },
+    "X_nup": {
+      "first40": [
+        0,
+        39
+      ],
+      "last1000": [
+        40,
+        1039
+      ],
+      "first0": [
+        0,
+        19
+      ],
+      "first90": [
+        20,
+        39
+      ],
+      "first0_without_zero": [
+        0,
+        18
+      ],
+      "last0": [
+        40,
+        539
+      ],
+      "last90": [
+        540,
+        1039
+      ]
+    }
+  },
+  "grids_decimal_k": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "lag_range": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "cut_scan_range": "20..(n-20), inclusive",
+  "marker_specs": [
+    "integer Decimal exact",
+    "10 or more significant digits Decimal.normalize"
+  ],
+  "fwer": "Holm across listed families, maxstat across scanned boundaries/lags",
+  "permutation_B": 999,
+  "scenario_B": 999,
+  "holdout": "sequential first 70% fit / last 30% test separately within late segments",
+  "scenarios": [
+    "normal",
+    "abs_normal",
+    "clip_normal",
+    "trunc_normal",
+    "round_0.01_normal",
+    "empirical_bootstrap",
+    "calibrated_jitter"
+  ],
+  "test_metrics": [
+    "negative_rate",
+    "zero_rate",
+    "integer_rate",
+    "grid_0.01_rate",
+    "duplicate_rate",
+    "q10",
+    "median",
+    "q90",
+    "std"
+  ],
+  "statistical_status": "conditional diagnostics, not identification of historical process",
+  "physical_audit": {
+    "rules": 21,
+    "cuts": [
+      23,
+      40
+    ],
+    "sources": "первичные Орлов, патенты, ZSK/GiS, ГОСТ, ISO, TDS Huntsman",
+    "confirmed_limit_violations": 0,
+    "needs_equipment_passport": true,
+    "same_specimen_map": false
+  },
+  "previous_search": "H17: MT19937, PCG64; normal, abs, clip; seed 0..9999; zero full prefixes for 6 output values; no new search",
+  "old_archives_missing": [
+    "Комплект_результатов_структуры_и_генераторов_ред1.0(1).zip",
+    "Результаты_физического_аудита_ChatHi_ред1.0(1).zip"
+  ]
+}

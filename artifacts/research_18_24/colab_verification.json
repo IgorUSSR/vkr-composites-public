@@ -1,0 +1,31 @@
+{
+  "models": 51,
+  "metrics": 153,
+  "test_rows": 281,
+  "feature_configurations": 20,
+  "pair_tests": 468,
+  "target_permutations": 999,
+  "control_configurations": 450,
+  "comparison": {
+    "numeric_csv": 12,
+    "max_abs_diff": 8.731149137020111e-11,
+    "by_file": {
+      "18_features/ablation.csv": 5.684341886080802e-14,
+      "18_features/fold_metrics.csv": 1.1368683772161603e-13,
+      "18_features/oof_predictions.csv": 9.094947017729282e-13,
+      "19_structure/scan.csv": 0.0,
+      "19_structure/scan_null.csv": 0.0,
+      "19_structure/segments.csv": 3.979039320256561e-13,
+      "20_dependence/pair_effects.csv": 9.367506770274758e-17,
+      "20_dependence/global_dependence.csv": 2.7755575615628914e-17,
+      "21_permutation/target_permutation.csv": 0.0,
+      "21_permutation/target_permutation_scores.csv": 2.220446049250313e-15,
+      "24_evaluation/metrics.csv": 8.731149137020111e-11,
+      "24_evaluation/predictions.csv": 1.2732925824820995e-11
+    },
+    "generator_same_families": 13,
+    "generator_columns": 13,
+    "generator_holdout_ks_max_abs_difference": 1.0869863342755082e-08,
+    "control_rmse_gain_median_max_abs_difference": 0.0004443012716277561
+  }
+}

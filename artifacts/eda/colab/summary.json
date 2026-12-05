@@ -1,0 +1,68 @@
+{
+  "environment": "colab",
+  "rows": 1023,
+  "columns": 13,
+  "quality": {
+    "rows": 1023,
+    "columns": 13,
+    "index_unique": true,
+    "missing_cells": 0,
+    "infinite_cells": 0,
+    "duplicate_rows": 0,
+    "index_min": 0,
+    "index_max": 1022
+  },
+  "iqr_coefficient": 1.5,
+  "iqr_comparison": "strict < lower or > upper",
+  "candidate_cells": 93,
+  "candidate_rows": 87,
+  "rows_removed": 0,
+  "scaled": false,
+  "models_trained": false,
+  "pair_count": 78,
+  "angle_counts": {
+    "0": 520,
+    "90": 503
+  },
+  "max_abs_pearson": {
+    "x": "Угол нашивки, град",
+    "y": "Плотность нашивки",
+    "value": 0.10794733646314783
+  },
+  "max_abs_spearman": {
+    "x": "Угол нашивки, град",
+    "y": "Плотность нашивки",
+    "value": 0.10053812390472243
+  },
+  "source_sha256": {
+    "X_nup.xlsx": "1c7aa1be64596020f5621ca72f0d0de43d2dc689ca48ff2229bb393f1e08cb52",
+    "X_bp.xlsx": "14b6a82bdc7511c15a8e58397cf42855e9ffa51baa289b8253cec288dca812c8"
+  },
+  "python": "3.13.18",
+  "versions": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "scipy": "1.16.3",
+    "openpyxl": "3.1.5"
+  },
+  "checks": "input hashes, exact dataframe invariance, candidate coverage, 78 unique pairs, correlations symmetry, angle coverage: passed",
+  "prior_exposure": "Вся исходная таблица просмотрена; будущий test не объявляется полностью независимым.",
+  "random_state": null,
+  "reason_no_random_state": "Детерминированный описательный анализ всех строк; семплирование не выполняется.",
+  "artifact_sha256": {
+    "angle_counts.csv": "a9aa6deb572e42dfc9486ade853b0e8d7fd77f98836ccf85da82cf20fae06e4f",
+    "candidate_rows.csv": "6d61733fc20a6eabee74735b8e655e0cb23ce1121fdf3a60e780a8dc8b150d37",
+    "column_codes.csv": "3073f2b24181349a2d5f1d1b4b65bbf469c26734f2168c10a9bd0b808ae1f1c0",
+    "correlation_pairs.csv": "bb37509db1028dc3d86511c4946b226396705f8cd5fec87b8f65fafd27e72f34",
+    "descriptive_statistics.csv": "75448b4d233b0225ac40c21822b2cca150917e6605ce1501c330cec9c300561c",
+    "iqr_bounds.csv": "554e2127422d54c855ff4214b8f63c5b311a18449705d77d178859ceac1ab544",
+    "iqr_candidates.csv": "a9a0834d527d4463531f05ccd545f516a375d33d913442e1ffb839a689f1b5c0",
+    "iqr_cell_mask.csv": "ba3dfc2479a82c48deaf63e981bc48d4b72e117d3e60a2e847ad89c893dd2c5c",
+    "pearson.csv": "e3e077b6cedacce52b63b5b7e784c971b5facddd3b666f78f214afb7abcf4c99",
+    "repetition_summary.csv": "92f59c496a5eee583e0cb46baf7596809207578234575a5b3c52f1b8dbeb8476",
+    "spearman.csv": "cc4edd9ad4c391addaf6d36c3a974450cdac08784c776555d173f23d24024831",
+    "Выводы_разведочного_анализа.md": "ecf07d00842fe1e640d0092deec809fbb89d922f2e0f62e5a9b8ba938a2e2618",
+    "Разведочный_анализ.pdf": "de063192dbe5b90881c64c1726a2daa997fdb3078b8b250c8de7426783a4c89c"
+  }
+}

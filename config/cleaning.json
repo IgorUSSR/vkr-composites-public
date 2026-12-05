@@ -1,0 +1,25 @@
+{
+  "revision": "1.0",
+  "iqr_coefficient": 1.5,
+  "quantile_interpolation": "linear",
+  "passes": 1,
+  "comparison": "strict",
+  "exclude_row_if": "any_selected_column_outside_fences",
+  "include_targets": true,
+  "iqr_excluded_columns": ["Угол нашивки, град"],
+  "physical_positive_columns": ["Плотность, кг/м3"],
+  "physical_nonnegative_columns": [
+    "Соотношение матрица-наполнитель", "модуль упругости, ГПа",
+    "Количество отвердителя, м.%", "Содержание эпоксидных групп,%_2",
+    "Поверхностная плотность, г/м2", "Модуль упругости при растяжении, ГПа",
+    "Прочность при растяжении, МПа", "Потребление смолы, г/м2"
+  ],
+  "review_only": {
+    "Количество отвердителя, м.%": "greater_than_100",
+    "Шаг нашивки": "equal_to_zero",
+    "Плотность нашивки": "equal_to_zero"
+  },
+  "material_specific_upper_bounds": null,
+  "normalization_performed": false,
+  "split_performed": false
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "source_hashes_equal": true,
+  "artifact_hashes_equal": true,
+  "colab_notebook": "",
+  "local_tests": 3,
+  "colab_tests_exit_code": 0,
+  "note": "CSV восстановлены по подтверждённым SHA-256; паспорт считан из вывода Colab."
+}

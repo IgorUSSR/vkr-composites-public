@@ -1,0 +1,797 @@
+{
+  "policy": "Freeze registry and CV selection before any scoring on the reserved split.",
+  "test_metrics_at_freeze": false,
+  "selection": "Лучший по средней CV RMSE среди моделей, прошедших критерий пункта 14. Для новых признаков дополнительно минимум семь выигрышей над исходными входами. При отсутствии кандидата выбирается лучший постоянный прогноз по CV.",
+  "source_sha256": {
+    "config/research_18_24.json": "353f0f20d8822c696edf9258f4ace99654946af44f08f7f464dd893eb94cb9ae",
+    "config/model_experiments.json": "af3842b1ef74a6be9490dd75996e68b9b948aa74a7f7f9cc99e6f2f67570a0c9",
+    "config/baselines.json": "d44fde1b25e7f82ac243e3abe9b9e43dd93acb0f0a2e3b8dcacdb7f57d062302",
+    "src/final_evaluation.py": "24f7a0dc0e7ee3bab365fdfbb1cbb45dcb4d035d3c3dc9049076e59b9bb00f52",
+    "src/physics_features.py": "653123e3e1faa897b094f091a471d1b91acb646d68c0984977eb9c6f6044dc1d",
+    "src/models.py": "4e1a533a1684e19a52933f339fd1dc1d7f5a3d81f384bd4a3b829546f09f02f8",
+    "src/neural.py": "cad74d1f28c84cdaa4dc4714af346c34bec9f44f59fef63aa339b51b779515b6",
+    "artifacts/research_18_24/local/18_features/ablation.csv": "6f6631966b2511386836e6ea4a9089fb033eea5e86ced3ea6c19be06414c0390",
+    "artifacts/research_18_24/local/18_features/oof_predictions.csv": "2b27fae1088d97b753cbba9d8b6de875428bfd6a87f10e2cefc6f5f268dc7105",
+    "artifacts/research_18_24/local/18_features/feature_candidates.json": "29615d847396f75994be94a0705d73fb01985a64cb52bef91c37238c6b273ae7",
+    "artifacts/model_experiments/local/screen.csv": "f1189f8f9c4b05354a6da952f5ce0c08f123a296383135e4e57ca80d62dc3b14",
+    "artifacts/model_experiments/local/tuned.csv": "24a04b87d25ffc55b46cc32a2c46c631f11c26420b4ca46d7a70f2332e80805a",
+    "artifacts/model_experiments/local/neural.csv": "239a144de382ce4edbd8a110818a474a75701261f8f824c0a97c201d950722e0",
+    "artifacts/model_experiments/local/oof_predictions.csv": "d1d886112634119668851f767ea90f000345113be0fe56aeae623b8ab6769d3a",
+    "artifacts/baselines/local/fold_metrics.csv": "6e0a5dd6219f62863faa29191e6f775b832b279358743b559b6cc866f3fab441",
+    "artifacts/baselines/local/ridge_vs_dummy.csv": "11eaacd78760fbba13288225f6e72a304f3cbb9b53cc1f4b5bf84bb24899905c",
+    "artifacts/baselines/local/oof_predictions.csv": "acf4927f2b475377f7342cd3aa9c6b8d425e6022eebdf77fdccbe13657a33093"
+  },
+  "registry": [
+    {
+      "point": 14,
+      "task": "modulus",
+      "model": "dummy_mean",
+      "kind": "dummy_mean",
+      "params": {},
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.0604105191305324,
+      "eligible": false
+    },
+    {
+      "point": 14,
+      "task": "modulus",
+      "model": "dummy_median",
+      "kind": "dummy_median",
+      "params": {},
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.0620707579260933,
+      "eligible": false
+    },
+    {
+      "point": 14,
+      "task": "modulus",
+      "model": "ridge",
+      "kind": "ridge",
+      "params": {
+        "alpha": 1.0,
+        "solver": "svd",
+        "fit_intercept": true
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.0950297661013217,
+      "eligible": false
+    },
+    {
+      "point": 14,
+      "task": "ratio",
+      "model": "dummy_mean",
+      "kind": "dummy_mean",
+      "params": {},
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 0.8993980708705547,
+      "eligible": false
+    },
+    {
+      "point": 14,
+      "task": "ratio",
+      "model": "dummy_median",
+      "kind": "dummy_median",
+      "params": {},
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 0.8992900422121582,
+      "eligible": false
+    },
+    {
+      "point": 14,
+      "task": "ratio",
+      "model": "ridge",
+      "kind": "ridge",
+      "params": {
+        "alpha": 1.0,
+        "solver": "svd",
+        "fit_intercept": true
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 0.9022168992957098,
+      "eligible": false
+    },
+    {
+      "point": 14,
+      "task": "strength",
+      "model": "dummy_mean",
+      "kind": "dummy_mean",
+      "params": {},
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 466.1799268028261,
+      "eligible": false
+    },
+    {
+      "point": 14,
+      "task": "strength",
+      "model": "dummy_median",
+      "kind": "dummy_median",
+      "params": {},
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 465.96530124291314,
+      "eligible": false
+    },
+    {
+      "point": 14,
+      "task": "strength",
+      "model": "ridge",
+      "kind": "ridge",
+      "params": {
+        "alpha": 1.0,
+        "solver": "svd",
+        "fit_intercept": true
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 466.8599539228718,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "modulus",
+      "model": "elasticnet",
+      "kind": "elasticnet",
+      "params": {
+        "alpha": 0.002,
+        "l1_ratio": 0.5,
+        "max_iter": 10000
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.08281507434558,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "modulus",
+      "model": "lasso",
+      "kind": "lasso",
+      "params": {
+        "alpha": 0.001,
+        "max_iter": 10000
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.0834828555900176,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "modulus",
+      "model": "catboost",
+      "kind": "catboost",
+      "params": {
+        "iterations": 100,
+        "depth": 4,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 5
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.0945699630313888,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "modulus",
+      "model": "ridge",
+      "kind": "ridge",
+      "params": {
+        "alpha": 1.0,
+        "solver": "svd"
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.0950297661013217,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "modulus",
+      "model": "extra_trees",
+      "kind": "extra_trees",
+      "params": {
+        "n_estimators": 64,
+        "max_depth": 5,
+        "min_samples_leaf": 5
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.1017813260572145,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "modulus",
+      "model": "random_forest",
+      "kind": "random_forest",
+      "params": {
+        "n_estimators": 64,
+        "max_depth": 5,
+        "min_samples_leaf": 5
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.1323247722754224,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "modulus",
+      "model": "knn",
+      "kind": "knn",
+      "params": {
+        "n_neighbors": 15,
+        "weights": "distance"
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.169313405654532,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "modulus",
+      "model": "svr",
+      "kind": "svr",
+      "params": {
+        "C": 1.0,
+        "epsilon": 0.05,
+        "gamma": "scale"
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.3935672807410318,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "strength",
+      "model": "elasticnet",
+      "kind": "elasticnet",
+      "params": {
+        "alpha": 0.002,
+        "l1_ratio": 0.5,
+        "max_iter": 10000
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 464.9642469605109,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "strength",
+      "model": "lasso",
+      "kind": "lasso",
+      "params": {
+        "alpha": 0.001,
+        "max_iter": 10000
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 464.9866902854419,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "strength",
+      "model": "extra_trees",
+      "kind": "extra_trees",
+      "params": {
+        "n_estimators": 64,
+        "max_depth": 5,
+        "min_samples_leaf": 5
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 465.0245316656466,
+      "eligible": true
+    },
+    {
+      "point": 15,
+      "task": "strength",
+      "model": "ridge",
+      "kind": "ridge",
+      "params": {
+        "alpha": 1.0,
+        "solver": "svd"
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 466.8599539228718,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "strength",
+      "model": "catboost",
+      "kind": "catboost",
+      "params": {
+        "iterations": 100,
+        "depth": 4,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 5
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 467.5858541618089,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "strength",
+      "model": "random_forest",
+      "kind": "random_forest",
+      "params": {
+        "n_estimators": 64,
+        "max_depth": 5,
+        "min_samples_leaf": 5
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 471.3281788127933,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "strength",
+      "model": "knn",
+      "kind": "knn",
+      "params": {
+        "n_neighbors": 15,
+        "weights": "distance"
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 479.4154254430643,
+      "eligible": false
+    },
+    {
+      "point": 15,
+      "task": "strength",
+      "model": "svr",
+      "kind": "svr",
+      "params": {
+        "C": 1.0,
+        "epsilon": 0.05,
+        "gamma": "scale"
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 532.2886491953902,
+      "eligible": false
+    },
+    {
+      "point": 16,
+      "task": "modulus",
+      "model": "elasticnet_tuned",
+      "kind": "elasticnet",
+      "params": {
+        "alpha": 0.02,
+        "l1_ratio": 0.5,
+        "max_iter": 10000
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.0604105191305324,
+      "eligible": false
+    },
+    {
+      "point": 16,
+      "task": "modulus",
+      "model": "lasso_tuned",
+      "kind": "lasso",
+      "params": {
+        "alpha": 0.02,
+        "max_iter": 10000
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 3.0604105191305324,
+      "eligible": false
+    },
+    {
+      "point": 16,
+      "task": "strength",
+      "model": "elasticnet_tuned",
+      "kind": "elasticnet",
+      "params": {
+        "alpha": 0.002,
+        "l1_ratio": 0.5,
+        "max_iter": 10000
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 464.9642469605109,
+      "eligible": false
+    },
+    {
+      "point": 16,
+      "task": "strength",
+      "model": "lasso_tuned",
+      "kind": "lasso",
+      "params": {
+        "alpha": 0.001,
+        "max_iter": 10000
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 464.9866902854419,
+      "eligible": false
+    },
+    {
+      "point": 17,
+      "task": "ratio",
+      "model": "mlp_32_16",
+      "kind": "mlp",
+      "params": {
+        "hidden": [
+          32,
+          16
+        ]
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 0.9202031800625924,
+      "eligible": false
+    },
+    {
+      "point": 17,
+      "task": "ratio",
+      "model": "mlp_32_16",
+      "kind": "mlp",
+      "params": {
+        "hidden": [
+          32,
+          16
+        ]
+      },
+      "group": "base",
+      "seed": 17,
+      "cv_rmse": 0.915455940698624,
+      "eligible": false
+    },
+    {
+      "point": 17,
+      "task": "ratio",
+      "model": "mlp_32_16",
+      "kind": "mlp",
+      "params": {
+        "hidden": [
+          32,
+          16
+        ]
+      },
+      "group": "base",
+      "seed": 2026,
+      "cv_rmse": 0.9178975827444288,
+      "eligible": false
+    },
+    {
+      "point": 17,
+      "task": "ratio",
+      "model": "mlp_64_32_16",
+      "kind": "mlp",
+      "params": {
+        "hidden": [
+          64,
+          32,
+          16
+        ]
+      },
+      "group": "base",
+      "seed": 42,
+      "cv_rmse": 0.921465086674002,
+      "eligible": false
+    },
+    {
+      "point": 17,
+      "task": "ratio",
+      "model": "mlp_64_32_16",
+      "kind": "mlp",
+      "params": {
+        "hidden": [
+          64,
+          32,
+          16
+        ]
+      },
+      "group": "base",
+      "seed": 17,
+      "cv_rmse": 0.9203552452689352,
+      "eligible": false
+    },
+    {
+      "point": 17,
+      "task": "ratio",
+      "model": "mlp_64_32_16",
+      "kind": "mlp",
+      "params": {
+        "hidden": [
+          64,
+          32,
+          16
+        ]
+      },
+      "group": "base",
+      "seed": 2026,
+      "cv_rmse": 0.9238858743986972,
+      "eligible": false
+    },
+    {
+      "point": 18,
+      "cv_rmse": 3.0604105191305324,
+      "eligible": false,
+      "task": "modulus",
+      "model": "elasticnet_tuned__composition",
+      "group": "composition",
+      "kind": "elasticnet",
+      "params": {
+        "alpha": 0.02,
+        "l1_ratio": 0.5,
+        "max_iter": 10000
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 3.0604105191305324,
+      "eligible": false,
+      "task": "modulus",
+      "model": "elasticnet_tuned__orientation",
+      "group": "orientation",
+      "kind": "elasticnet",
+      "params": {
+        "alpha": 0.02,
+        "l1_ratio": 0.5,
+        "max_iter": 10000
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 3.0604105191305324,
+      "eligible": false,
+      "task": "modulus",
+      "model": "elasticnet_tuned__technology",
+      "group": "technology",
+      "kind": "elasticnet",
+      "params": {
+        "alpha": 0.02,
+        "l1_ratio": 0.5,
+        "max_iter": 10000
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 3.0604105191305324,
+      "eligible": false,
+      "task": "modulus",
+      "model": "elasticnet_tuned__combined",
+      "group": "combined",
+      "kind": "elasticnet",
+      "params": {
+        "alpha": 0.02,
+        "l1_ratio": 0.5,
+        "max_iter": 10000
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 464.9642469605109,
+      "eligible": false,
+      "task": "strength",
+      "model": "elasticnet_tuned__composition",
+      "group": "composition",
+      "kind": "elasticnet",
+      "params": {
+        "alpha": 0.002,
+        "l1_ratio": 0.5,
+        "max_iter": 10000
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 465.17391055352726,
+      "eligible": false,
+      "task": "strength",
+      "model": "elasticnet_tuned__orientation",
+      "group": "orientation",
+      "kind": "elasticnet",
+      "params": {
+        "alpha": 0.002,
+        "l1_ratio": 0.5,
+        "max_iter": 10000
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 464.9642469605109,
+      "eligible": false,
+      "task": "strength",
+      "model": "elasticnet_tuned__technology",
+      "group": "technology",
+      "kind": "elasticnet",
+      "params": {
+        "alpha": 0.002,
+        "l1_ratio": 0.5,
+        "max_iter": 10000
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 465.17391055352726,
+      "eligible": false,
+      "task": "strength",
+      "model": "elasticnet_tuned__combined",
+      "group": "combined",
+      "kind": "elasticnet",
+      "params": {
+        "alpha": 0.002,
+        "l1_ratio": 0.5,
+        "max_iter": 10000
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 467.2863315487665,
+      "eligible": false,
+      "task": "strength",
+      "model": "extra_trees__composition",
+      "group": "composition",
+      "kind": "extra_trees",
+      "params": {
+        "n_estimators": 64,
+        "max_depth": 5,
+        "min_samples_leaf": 5
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 467.3300020232399,
+      "eligible": false,
+      "task": "strength",
+      "model": "extra_trees__orientation",
+      "group": "orientation",
+      "kind": "extra_trees",
+      "params": {
+        "n_estimators": 64,
+        "max_depth": 5,
+        "min_samples_leaf": 5
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 467.7776181707276,
+      "eligible": false,
+      "task": "strength",
+      "model": "extra_trees__technology",
+      "group": "technology",
+      "kind": "extra_trees",
+      "params": {
+        "n_estimators": 64,
+        "max_depth": 5,
+        "min_samples_leaf": 5
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 467.6266682286098,
+      "eligible": false,
+      "task": "strength",
+      "model": "extra_trees__combined",
+      "group": "combined",
+      "kind": "extra_trees",
+      "params": {
+        "n_estimators": 64,
+        "max_depth": 5,
+        "min_samples_leaf": 5
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 0.9221910143094292,
+      "eligible": false,
+      "task": "ratio",
+      "model": "mlp_32_16__composition",
+      "group": "composition",
+      "kind": "mlp",
+      "params": {
+        "hidden": [
+          32,
+          16
+        ]
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 0.9165389223506356,
+      "eligible": false,
+      "task": "ratio",
+      "model": "mlp_32_16__orientation",
+      "group": "orientation",
+      "kind": "mlp",
+      "params": {
+        "hidden": [
+          32,
+          16
+        ]
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 0.9165017007445666,
+      "eligible": false,
+      "task": "ratio",
+      "model": "mlp_32_16__technology",
+      "group": "technology",
+      "kind": "mlp",
+      "params": {
+        "hidden": [
+          32,
+          16
+        ]
+      },
+      "seed": 42
+    },
+    {
+      "point": 18,
+      "cv_rmse": 0.9170881977825258,
+      "eligible": false,
+      "task": "ratio",
+      "model": "mlp_32_16__combined",
+      "group": "combined",
+      "kind": "mlp",
+      "params": {
+        "hidden": [
+          32,
+          16
+        ]
+      },
+      "seed": 42
+    }
+  ],
+  "selected": {
+    "modulus": {
+      "point": 14,
+      "model": "dummy_mean",
+      "seed": 42,
+      "cv_rmse": 3.0604105191305324,
+      "meets_baseline_criterion": false
+    },
+    "strength": {
+      "point": 15,
+      "model": "extra_trees",
+      "seed": 42,
+      "cv_rmse": 465.0245316656466,
+      "meets_baseline_criterion": true
+    },
+    "ratio": {
+      "point": 14,
+      "model": "dummy_median",
+      "seed": 42,
+      "cv_rmse": 0.8992900422121582,
+      "meets_baseline_criterion": false
+    }
+  }
+}

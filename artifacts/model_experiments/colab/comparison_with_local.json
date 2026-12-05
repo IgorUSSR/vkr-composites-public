@@ -1,0 +1,21 @@
+{
+  "environment": "colab",
+  "numeric_tables": 10,
+  "tolerance": {
+    "rtol": 1e-08,
+    "atol": 1e-08
+  },
+  "max_abs_differences": {
+    "fold_metrics.csv": 1.0231815394945443e-12,
+    "grid_cv_results_raw.csv": 2.7755575615628914e-17,
+    "grid_results.csv": 1.1368683772161603e-13,
+    "learning_curves.csv": 1.033895191682177e-15,
+    "neural.csv": 7.105427357601002e-15,
+    "neural_membership.csv": 0.0,
+    "oof_errors.csv": 1.750777300912887e-11,
+    "oof_predictions.csv": 1.750777300912887e-11,
+    "screen.csv": 1.1368683772161603e-13,
+    "tuned.csv": 5.684341886080802e-14
+  },
+  "test_evaluated": false
+}

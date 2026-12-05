@@ -1,0 +1,64 @@
+{
+  "environment": "local",
+  "tests_passed": 21,
+  "rtol": 1e-10,
+  "atol": 1e-10,
+  "tables": {
+    "cv_summary.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "feature_roles.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "fold_metrics.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "metrics.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "oof_errors.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "oof_predictions.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "ridge_vs_dummy.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "target_diagnostics.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "train_predictions.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    }
+  },
+  "json_files": {
+    "fitted_models.json": {
+      "numerically_equal": true,
+      "byte_equal": true
+    },
+    "feature_specification.json": {
+      "numerically_equal": true,
+      "byte_equal": true
+    }
+  },
+  "all_equal": true
+}

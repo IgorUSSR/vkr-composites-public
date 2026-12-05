@@ -1,0 +1,72 @@
+{
+  "revision": "1.0",
+  "environment": "local",
+  "python": "3.12.14",
+  "sklearn": "1.8.0",
+  "input_normalized_sha256": "9c693eb471103e193a773e8ee60181f37beb381707fa837add04feeed55c49fd",
+  "input_cleaned_sha256": "c696fe8908f8a551c53c6a960ba00d26d8ee488247f6aaac2ddff0e9217abbbb",
+  "config_sha256": "ade5db825847d9d8f2446f7f1f6f3fbaa67ce167a608713a0450fe6941a28ae7",
+  "code_sha256": {
+    "src/splits.py": "76d4f668f1e9002e2381c619d101e8f633c2e78f1ceed01ab95094c5905dbe9a",
+    "src/data_contract.py": "0fe11948caa79e4b96e8b4bd7263f3e199c4566b09f55f98a58dca65befa0f4b"
+  },
+  "rows": 936,
+  "train_rows": 655,
+  "test_rows": 281,
+  "test_size_requested": 0.3,
+  "test_fraction_actual": 0.3002136752136752,
+  "random_state": 42,
+  "shuffle": true,
+  "stratify": null,
+  "cv": {
+    "n_splits": 10,
+    "shuffle": true,
+    "random_state": 42,
+    "scope": "train only",
+    "validation_sizes": [
+      66,
+      66,
+      66,
+      66,
+      66,
+      65,
+      65,
+      65,
+      65,
+      65
+    ]
+  },
+  "angle_counts": [
+    {
+      "angle_degrees": 0,
+      "all_rows": 457,
+      "train_rows": 315,
+      "test_rows": 142
+    },
+    {
+      "angle_degrees": 90,
+      "all_rows": 479,
+      "train_rows": 340,
+      "test_rows": 139
+    }
+  ],
+  "invariants_checked": [
+    "disjoint_train_test",
+    "complete_index_coverage",
+    "no_test_in_cv",
+    "each_train_row_once_in_validation",
+    "repeat_seed_order_exact",
+    "both_angle_categories_in_each_split"
+  ],
+  "preprocessing_before_split": true,
+  "models_trained": false,
+  "limitation": "Статистическая очистка и MinMax рассчитаны до split. Это разбиение очищенной таблицы, не независимая проверка всей подготовки.",
+  "artifact_sha256": {
+    "angle_counts.csv": "b8669d5ce8abd6c59eb9ce19ea04534c163afef6fdd993a0d48a57a3078d018b",
+    "cv_folds.csv": "92ce67a3fd344053f1b5f81cd5964efea2f4c49d41cfe617f3dd6f2046137560",
+    "fold_sizes.csv": "c73399e518a691a7834ad9350094fec5aaf381e2d860b041f5c850a73e634cdc",
+    "split_membership.csv": "df33c7f28bb6eb3fcf28a79b9d89c96d9f2b65aa32a13becf1b4c51e626b0637",
+    "test_indices.csv": "12edacbbdfdca5dd71b281fe146c24071e9e10d419153cec6cb09811fb20b85b",
+    "train_indices.csv": "e0139dc5c1e8abb07fedf58db9c172ed92395d96561ddf7013d37ec742132fdf"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "environment": "colab",
+  "tests_passed": 21,
+  "rtol": 1e-10,
+  "atol": 1e-10,
+  "tables": {
+    "cv_summary.csv": {
+      "numerically_equal": true,
+      "byte_equal": false,
+      "max_abs_difference": 7.105427357601002e-15
+    },
+    "feature_roles.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "fold_metrics.csv": {
+      "numerically_equal": true,
+      "byte_equal": false,
+      "max_abs_difference": 1.1368683772161603e-13
+    },
+    "metrics.csv": {
+      "numerically_equal": true,
+      "byte_equal": false,
+      "max_abs_difference": 5.684341886080802e-14
+    },
+    "oof_errors.csv": {
+      "numerically_equal": true,
+      "byte_equal": false,
+      "max_abs_difference": 1.3642420526593924e-12
+    },
+    "oof_predictions.csv": {
+      "numerically_equal": true,
+      "byte_equal": false,
+      "max_abs_difference": 1.3642420526593924e-12
+    },
+    "ridge_vs_dummy.csv": {
+      "numerically_equal": true,
+      "byte_equal": false,
+      "max_abs_difference": 2.220446049250313e-14
+    },
+    "target_diagnostics.csv": {
+      "numerically_equal": true,
+      "byte_equal": true,
+      "max_abs_difference": 0.0
+    },
+    "train_predictions.csv": {
+      "numerically_equal": true,
+      "byte_equal": false,
+      "max_abs_difference": 9.094947017729282e-13
+    }
+  },
+  "json_files": {
+    "fitted_models.json": {
+      "numerically_equal": true,
+      "byte_equal": false
+    },
+    "feature_specification.json": {
+      "numerically_equal": true,
+      "byte_equal": true
+    }
+  },
+  "all_equal": true
+}

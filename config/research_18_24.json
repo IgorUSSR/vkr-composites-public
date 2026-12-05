@@ -1,0 +1,21 @@
+{
+  "base_plan": "7.6",
+  "seed": 20261111,
+  "feature_seed": 42,
+  "minimum_fold_wins": 7,
+  "feature_groups": ["composition", "orientation", "technology", "combined"],
+  "structure_min_prefix": 12,
+  "structure_min_suffix": 64,
+  "historical_cuts": [23, 40],
+  "tail_start_index": 40,
+  "permutation_block_rows": 128,
+  "permutations_preview": 199,
+  "permutations_final": 999,
+  "dependence_bins": 5,
+  "generator_validation_fraction": 0.30,
+  "generator_bootstrap": 99,
+  "control_repeats": 6,
+  "control_folds": 5,
+  "control_trees": 32,
+  "test_policy": "Freeze registry and CV selection before any scoring on the reserved split."
+}
