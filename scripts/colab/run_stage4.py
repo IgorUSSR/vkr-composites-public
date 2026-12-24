@@ -142,6 +142,9 @@ class Audit:
 
     def initialize(self):
         manifest_hash = verify_snapshot(ROOT)
+        from verify_stage4_followups import notebook_source
+        for key in ('22_1', 'pairs'):
+            notebook_source(ROOT / 'notebooks' / NOTEBOOKS[key], key)
         if sha(self.package) != EXPECTED['zip_sha256']:
             raise ValueError('SHA-256 пакета входов отличается')
         if not self.source.exists():

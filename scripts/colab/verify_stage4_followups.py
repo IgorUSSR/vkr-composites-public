@@ -13,8 +13,6 @@ import subprocess
 import sys
 from zipfile import ZipFile
 
-import numpy as np
-import pandas as pd
 
 HASHES = {
     "X_bp.xlsx": "14b6a82bdc7511c15a8e58397cf42855e9ffa51baa289b8253cec288dca812c8",
@@ -28,7 +26,7 @@ NOTEBOOKS = {
 }
 CODE_SHA = {
     "22_1": "ebd6dc9df98e2774866417d84048c59415e33f03a64d8c5b5e53becacb62e315",
-    "pairs": "5b58af661b29a1eaec8cb8fdd0651d9ef91fd17fd82ba4dc8b4e7c0f159ccdfe",
+    "pairs": "e2e2918b20842fe81d0457b6c7a96bbc8853522d58919011a67af1c406962754",
 }
 TOLERANCE = 1e-8
 
@@ -68,6 +66,8 @@ def run(label, notebooks, folder, root):
 
 
 def compare_csv(generated, expected, filename):
+    import numpy as np
+    import pandas as pd
     a = pd.read_csv(io.BytesIO(generated), float_precision="round_trip")
     b = pd.read_csv(io.BytesIO(expected), float_precision="round_trip")
     require(a.shape == b.shape and list(a.columns) == list(b.columns), f"Схема: {filename}")
@@ -116,6 +116,8 @@ def prepare_source(source_zip, folder):
 
 
 def independent_pairs(folder):
+    import numpy as np
+    import pandas as pd
     oof = pd.read_csv(folder/"прогнозы_OOF.csv", float_precision="round_trip")
     folds = pd.read_csv(folder/"метрики_по_блокам.csv", float_precision="round_trip")
     repeats = pd.read_csv(folder/"метрики_по_повторам.csv", float_precision="round_trip")
