@@ -1,4 +1,4 @@
-"""Сводка MSE, MAE и MAPE по сохраненным прогнозам пунктов 14–17."""
+"""Сводка MSE, MAE и MAPE по сохраненным прогнозам моделей."""
 
 import json
 from pathlib import Path

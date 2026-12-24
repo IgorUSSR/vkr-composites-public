@@ -1,5 +1,4 @@
 {
-  "base_plan": "7.3",
   "random_state": 42,
   "primary_metric": "mean_fold_rmse_original_units",
   "minimum_fold_wins": 7,

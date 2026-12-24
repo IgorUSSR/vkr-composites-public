@@ -62,7 +62,7 @@ def freeze(root, out, cfg):
         selected[task]=dict(point=best['point'],model=best['model'],seed=best['seed'],
                             cv_rmse=best['cv_rmse'],meets_baseline_criterion=bool(eligible))
     locked = dict(policy=cfg['test_policy'], test_metrics_at_freeze=False,
-                  selection='Лучший по средней CV RMSE среди моделей, прошедших критерий пункта 14. '
+                  selection='Лучший по средней CV RMSE среди моделей, прошедших критерий сравнения с базовым прогнозом. '
                             'Для новых признаков дополнительно минимум семь выигрышей над исходными входами. '
                             'При отсутствии кандидата выбирается лучший постоянный прогноз по CV.',
                   source_sha256={str(p.relative_to(root)):sha256(p) for p in inputs},

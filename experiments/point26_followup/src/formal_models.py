@@ -1,4 +1,4 @@
-"""Фиксированные семейства регрессоров для пунктов 15 и 16."""
+"""Фиксированные семейства регрессоров."""
 
 from catboost import CatBoostRegressor
 from sklearn.ensemble import ExtraTreesRegressor, RandomForestRegressor

@@ -6,5 +6,5 @@ scipy>=1.15,<2
 openpyxl>=3.1,<4
 matplotlib>=3.10,<4
 
-# Пункты 15-17. Версия CatBoost одинакова локально и в Colab.
+# Версия CatBoost одинакова локально и в Colab.
 catboost==1.2.8

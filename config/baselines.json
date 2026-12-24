@@ -1,6 +1,5 @@
 {
   "revision": "1.0",
-  "base_plan": "7.2",
   "scope": "train_and_saved_10fold_cv_only",
   "test_evaluation": false,
   "normalized_sha256": "9c693eb471103e193a773e8ee60181f37beb381707fa837add04feeed55c49fd",

@@ -83,4 +83,4 @@ for name in ('artifacts', 'logs'):
 shutil.copy2(root/'app/composite_models.joblib', archive_root/'composite_models.joblib')
 print((archive_root/'logs/25_bundle.log').read_text(), flush=True)
 print((archive_root/'logs/25_streamlit.log').read_text(), flush=True)
-print('ПУНКТ 26: СКВОЗНОЙ РАСЧЕТ ЗАВЕРШЕН', flush=True)
+print('СКВОЗНОЙ РАСЧЕТ ЗАВЕРШЕН', flush=True)

@@ -1,4 +1,4 @@
-"""Пункт 13: фиксированное разбиение после нормализации, CV только на train."""
+"""Фиксированное разбиение после нормализации, CV только на train."""
 from pathlib import Path
 import argparse
 import importlib.metadata

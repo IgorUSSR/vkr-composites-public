@@ -1,4 +1,4 @@
-"""Экспорт и локальная сверка утвержденных моделей пункта 24."""
+"""Экспорт и локальная сверка утвержденных моделей итоговой оценки."""
 
 import argparse
 import json
@@ -34,7 +34,7 @@ def build(root, output):
     if (freeze_hash != (experiment / "freeze.sha256").read_text().strip()
             or freeze_hash != receipt["freeze_sha256"]
             or freeze["selected"] != receipt["selected"]):
-        raise ValueError("Реестр моделей не соответствует итогам пункта 24.")
+        raise ValueError("Реестр моделей не соответствует итогам тестирования.")
 
     baselines_path = root / "config/baselines.json"
     if sha256(baselines_path) != freeze["source_sha256"]["config/baselines.json"]:

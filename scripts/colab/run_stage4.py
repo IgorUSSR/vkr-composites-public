@@ -70,6 +70,8 @@ def verify_snapshot(root, *, staged=False):
             entries.setdefault(f'data/raw/{name}', digest)
     actual = set()
     for path in root.rglob('*'):
+        if path.relative_to(root).parts[0] == '.git':
+            continue
         if path.is_symlink():
             raise ValueError(f'Ожидался обычный файл: {path}')
         if path.is_file() and path != manifest:
@@ -84,11 +86,11 @@ def verify_snapshot(root, *, staged=False):
 
 def materialize_inputs(package, inputs, source):
     if sha(package) != EXPECTED['zip_sha256']:
-        raise ValueError('SHA-256 закрытого пакета входов отличается')
+        raise ValueError('SHA-256 пакета входов отличается')
     with ZipFile(package) as archive:
         members = EXPECTED['members']
         if sorted(archive.namelist()) != sorted(members):
-            raise ValueError('Состав закрытого пакета входов отличается')
+            raise ValueError('Состав пакета входов отличается')
         for name, digest in members.items():
             content = archive.read(name)
             if sha256(content).hexdigest() != digest:
@@ -141,11 +143,11 @@ class Audit:
     def initialize(self):
         manifest_hash = verify_snapshot(ROOT)
         if sha(self.package) != EXPECTED['zip_sha256']:
-            raise ValueError('SHA-256 закрытого пакета входов отличается')
+            raise ValueError('SHA-256 пакета входов отличается')
         if not self.source.exists():
             if self.inputs.exists():
                 raise ValueError('Для запуска нужен новый рабочий каталог')
-            shutil.copytree(ROOT, self.source)
+            shutil.copytree(ROOT, self.source, ignore=shutil.ignore_patterns(".git"))
             materialize_inputs(self.package, self.inputs, self.source)
         if verify_snapshot(self.source, staged=True) != manifest_hash:
             raise ValueError('Манифест подготовленного снимка отличается')
@@ -303,7 +305,7 @@ def main():
     parser.add_argument('work_dir', type=Path)
     accepted = ['verify', 'package', 'main', 'research', '22_1', '22_2', 'pairs', 'followup']
     parser.add_argument('stage', choices=accepted)
-    parser.add_argument('--inputs', type=Path, required=True)
+    parser.add_argument('--inputs', type=Path, default=ROOT / 'data/inputs.zip')
     args = parser.parse_args()
     if args.work_dir.resolve().is_relative_to(ROOT):
         parser.error('Рабочий каталог должен находиться вне снимка')

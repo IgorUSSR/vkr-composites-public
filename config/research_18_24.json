@@ -1,5 +1,4 @@
 {
-  "base_plan": "7.6",
   "seed": 20261111,
   "feature_seed": 42,
   "minimum_fold_wins": 7,

@@ -45,8 +45,7 @@ TASKS = {'modulus': {'target': 'Модуль упругости при раст�
                         'Плотность нашивки'],
            'target_parameters': 'target_ratio.json'}}
 
-MODEL_CONFIG = {'base_plan': '7.3',
- 'random_state': 42,
+MODEL_CONFIG = {'random_state': 42,
  'primary_metric': 'mean_fold_rmse_original_units',
  'minimum_fold_wins': 7,
  'finalists_per_task': 2,

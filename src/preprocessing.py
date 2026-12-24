@@ -1,4 +1,4 @@
-"""Пункт 12: MinMax до разбиения и отдельное обратимое кодирование угла."""
+"""MinMax до разбиения и отдельное обратимое кодирование угла."""
 from pathlib import Path
 import argparse
 import importlib.metadata
@@ -132,7 +132,7 @@ def run(root, environment='local'):
               'angle_column': ANGLE, 'normalized_values_unit': 'безразмерные',
               'column_headers': 'Оригинальные заголовки сохранены для сопоставления; указанные в них единицы относятся к исходным значениям.',
               'final_model_inputs_approved': False,
-              'note': 'Раздельные scaler для трех целей не утверждают состав входов моделей. В зависимости от задачи отношение может стать входом по отдельному решению пункта 14.'}
+              'note': 'Раздельные scaler для трех целей не утверждают состав входов моделей. В зависимости от задачи отношение может стать входом при выборе признаков для базовых прогнозов.'}
     write_json(out/'schema.json', schema)
     summary = {'revision': config['revision'], 'environment': environment,
                'python': platform.python_version(),

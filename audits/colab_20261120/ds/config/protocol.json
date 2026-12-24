@@ -2,7 +2,6 @@
   "schema_version": "1.0",
   "date": "2026-11-18",
   "master_seed": 20261118,
-  "state": "DS: выполнено локально дважды; PHY01-PHY21: выполнено локально и перепроверено; Colab не запускался",
   "inputs": {
     "X_bp.xlsx": {
       "rows": 1023,
@@ -134,9 +133,5 @@
     "needs_equipment_passport": true,
     "same_specimen_map": false
   },
-  "previous_search": "H17: MT19937, PCG64; normal, abs, clip; seed 0..9999; zero full prefixes for 6 output values; no new search",
-  "old_archives_missing": [
-    "Комплект_результатов_структуры_и_генераторов_ред1.0(1).zip",
-    "Результаты_физического_аудита_ChatHi_ред1.0(1).zip"
-  ]
+  "previous_search": "H17: MT19937, PCG64; normal, abs, clip; seed 0..9999; zero full prefixes for 6 output values; no new search"
 }

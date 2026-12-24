@@ -1,4 +1,4 @@
-"""Пункт 14: фиксированные входы, постоянные прогнозы и Ridge на train/CV."""
+"""Фиксированные входы, постоянные прогнозы и Ridge на train/CV."""
 from pathlib import Path
 import argparse
 import importlib.metadata

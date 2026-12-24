@@ -1,4 +1,4 @@
-"""Собрать входной ZIP пункта 26 из файлов текущей версии проекта."""
+"""Собрать входной ZIP основного расчета из файлов текущей версии проекта."""
 import argparse
 from hashlib import sha256
 import json
@@ -25,10 +25,10 @@ def package(destination, workbooks=None):
         if workbooks is not None and Path(name).parent == Path('data/raw'):
             path = workbooks / Path(name).name
         if not path.is_file():
-            raise FileNotFoundError(f'Отсутствует вход пункта 26: {path}')
+            raise FileNotFoundError(f'Отсутствует вход основного расчета: {path}')
         data = path.read_bytes()
         if sha256(data).hexdigest() != expected_hash:
-            raise ValueError(f'Файл {name} отличается от проверенного входа пункта 26')
+            raise ValueError(f'Файл {name} отличается от проверенного входа основного расчета')
         inputs[name] = data
 
     with ZipFile(destination, 'x', compression=ZIP_DEFLATED) as archive:
